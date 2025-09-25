@@ -1,0 +1,24 @@
+# See https://docs.github.com/en/get-started/quickstart/gitignore-templates for PHP
+/vendor/
+/node_modules/
+*.log
+*.env
+uploads/
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.bak
+*.swp
+*.swo
+.env.*
+*.sqlite
+*.zip
+*.tar.gz
+*.tar
+*.gz
+*.7z
+*.rar
+*.tmp
+*.cache
+composer.lock
